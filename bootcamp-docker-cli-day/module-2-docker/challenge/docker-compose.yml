@@ -1,0 +1,5 @@
+# Create Dockerfile
+cat > Dockerfile << 'EOF'
+FROM nginx:alpine
+COPY index.html /usr/share/nginx/html/
+EOF
